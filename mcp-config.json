@@ -1,0 +1,107 @@
+{
+  "tavily": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "tavily-mcp@0.1.4"
+    ],
+    "env": {
+      "TAVILY_API_KEY": "${input:tavily_api_key}"
+    },
+    "type": "stdio"
+  },
+  "playwright": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@executeautomation/playwright-mcp-server"
+    ],
+    "type": "stdio"
+  },
+  "github": {
+    "type": "http",
+    "url": "https://api.githubcopilot.com/mcp/"
+  },
+  "memory": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-memory"
+    ],
+    "type": "stdio"
+  },
+  "fetch": {
+    "command": "uvx",
+    "args": [
+      "mcp-server-fetch"
+    ],
+    "type": "stdio"
+  },
+  "context7": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@upstash/context7-mcp@latest"
+    ]
+  },
+  "google-sheets": {
+    "command": "npx",
+    "args": [
+      "mcp-google-sheets"
+    ],
+    "type": "stdio"
+  },
+  "monday": {
+    "command": "npx",
+    "args": [
+      "mcp-server-monday"
+    ],
+    "type": "stdio"
+  },
+  "notion": {
+    "command": "npx",
+    "args": [
+      "notion-mcp-server"
+    ],
+    "type": "stdio"
+  },
+  "filesystem": {
+    "command": "npx",
+    "args": [
+      "@modelcontextprotocol/server-filesystem"
+    ],
+    "type": "stdio"
+  },
+  "slack": {
+    "command": "npx",
+    "args": [
+      "slack-mcp-server"
+    ],
+    "type": "stdio"
+  },
+  "everything": {
+    "command": "npx",
+    "args": [
+      "@modelcontextprotocol/server-everything"
+    ],
+    "type": "stdio"
+  },
+  "TalkToFigma": {
+    "command": "npx",
+    "args": [
+      "@sethdouglasford/mcp-figma@latest"
+    ]
+  },
+  "stability-ai": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-server-stability-ai"
+    ],
+    "env": {
+      "STABILITY_AI_API_KEY": "${input:stability_ai_api_key}",
+      "IMAGE_STORAGE_DIRECTORY": ""
+    },
+    "type": "stdio"
+  }
+}
